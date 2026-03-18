@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>OUINO</title>
+<meta name="viewport" content="initial-scale=1,height=device-height,user-scalable=no, width=device-width,maximum-scale=1,minimum-scale=1,viewport-fit=cover"/>	
+<link rel="stylesheet" href="scripts/purchase.css" type="text/css">
+	
+<script>var meta = document.createElement('meta');meta.httpEquiv = "Content-Security-Policy";meta.content = "default-src *; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'";document.head.appendChild(meta);</script> 	
+	
+<script src="../scripts/zVocab.js"></script>
+<script src="../scripts/jquery-1.11.0.min.js"></script>
+<script src="../scripts/jquery-ui.min.js"></script>
+<script src="../cordova.js"></script> 	
+<script src="scripts/purchase.js"></script> 
+</head>
+
+<body>
+
+<div id="backer"></div>
+<div id="back"><img src="images/arrow.svg" alt="go back"/></div>
+	
+<div class="app" style="display:none"><div id="deviceready" class="blink" hidden="true"><p class="event listening"></p><p class="event received"></p></div><h1></h1><div><div id="status-container" style="background:#000"><p id="status"></p></div><button id="restore-purchases" type="button" class="tester-button"></button><button id="get-customer-info" type="button" class="tester-button"></button></div></div>	
+	
+<div id="privacyWrap"><div class="privacyNotice">
+<strong>Collection and Use of Personal Information.</strong><br><br>
+
+When you sign up for an account with OUINO, we collect and use your personal information in accordance with the EU General Data Protection Regulation (GDPR).
+
+The personal information we collect includes your name, email address, password, and any other information you choose to provide. We collect this information in order to create and manage your account, to provide you with our services, and to communicate with you about your account and our services. We will never send you marketing emails.
+
+By creating an account on this platform, you are giving us your consent to collect and use your personal information as described above. You have the right to withdraw your consent at any time by  contacting us to request that your personal information be deleted. However, this will result in your account being terminated.
+
+We take the security and privacy of your personal information seriously and will take all reasonable measures to protect your information from unauthorized access, disclosure, or misuse. We will never share your personal information with any third parties except as necessary to provide our services or as required by law.
+
+You have the right to access, update, or delete your personal information at any time by logging into your account or contacting us. If you have any questions or concerns about our collection and use of your personal information, please contact us.
+</div></div>
+	
+<div id="successWrap"><div class="successNotice">
+<h3>Thanks! Your account was created successfully!</h3><br>
+<span class="succSpan lifetimeB">Thank you for your purchase of OUINO <span class="lang"></span> Complete and for choosing us as your <span class="lang"></span>-learning solution. You have a lifetime access to the program. You'll always be able to download OUINO to a new device in the future.</span>
+<span class="succSpan 3monthB">Thank you for your purchase of OUINO <span class="lang"></span> Complete and for choosing us as your <span class="lang"></span>-learning solution. You have a 3-month access to the program. Your account will be deactivated after 3 months and it will NOT be auto-renewed. Simply purchase the program again to reactivate it.</span>
+<span class="succSpan 6monthB">Thank you for your purchase of OUINO <span class="lang"></span> Complete and for choosing us as your <span class="lang"></span>-learning solution. You have a 6-month access to the program. Your account will be deactivated after 3 months and it will NOT be auto-renewed. Simply purchase the program again to reactivate it.</span>
+<span class="succSpan 12monthB">Thank you for your purchase of OUINO <span class="lang"></span> Complete and for choosing us as your <span class="lang"></span>-learning solution. You have a 12-month access to the program. Your account will be deactivated after 3 months and it will NOT be auto-renewed. Simply purchase the program again to reactivate it.</span><br>
+
+Now that you have an account, you can install the program on all your devices. Simply log into our member area on our website to have access to all OUINO products currently under your email address. You can download and install the program and log into the installed app. The login link can be found on every page of our website in the footer (very bottom) area.
+	
+<img src="images/login.png"/> 
+<div id="okayBtn">TAP HERE TO BEGIN</div>	
+</div></div>	
+		
+	
+<div id="loginWrap">
+  <div id="loginCenter">
+	   <h1 style="font-size: 32px; margin-top: 10px;">Create <strong>OUINO <span class="lang"></span></strong> Account</h1>
+	  <p>We only collect this information to create and manage your account, and for communications necessary to provide our services. <em>Learn more.</em></p>
+    <form autocomplete="off" id="registerForm" class="allForms">
+      <input type="name" id="nameFieldSet" required class="registerField" style="top:0px;" placeholder="Enter Full Name"/>
+      <input type="email" id="emailFieldSet" required class="registerField" style="top:55px;" placeholder="Enter Email Address"/>
+	  <input type="password" id="jguyr4Set" required class="registerField" style="top:122px;" placeholder="Create Password"/>
+      <input type="password" id="jguyr4Set2" required class="registerField" style="top:174px;" placeholder="Confirm Password"/>
+      <div class="loginOptions lifetime">PURCHASE LIFETIME ACCESS</div>
+	  <div class="loginOptions 3month">PURCHASE 3-MONTH ACCESS</div>
+	  <div class="loginOptions 6month">PURCHASE 6-MONTH ACCESS</div>
+	  <div class="loginOptions 12month">PURCHASE 12-MONTH ACCESS</div>	
+    </form>
+   <div id="loginBelow">
+  <h3>Expired <span class="lang"></span> account?</h3>
+  <p>If you already have an expired OUINO <span class="lang"></span> account, simply enter the matching email address above to purchase the program again and update your account.</p>
+  </div>
+  </div>
+
+ </div>
+	
+	
+<div id="bodyDiv">
+  <div id="mainContent">
+    <div id="content1">
+      <h1 id="head1">OUINO <span class="lang"></span></h1>
+<h3 id="head2">Choose Your Plan</h3>
+      <div id="lifetime" class="priceBox">
+        <div class="topPrice">
+          <div class="topLabel">LIFETIME ACCESS</div>
+			<div class="topMonth">Use it forever!</div>
+        </div>
+        <div class="point">
+          <div class="check yes"></div>
+          <strong>60-day</strong> Satisfaction Guarantee</div>
+        <div class="point">
+          <div class="check yes"></div>
+          Pay Once and Use Forever!</div>
+        <div class="point">
+          <div class="check yes"></div>
+          Free Lifetime Upgrades</div>
+        
+        <!--<div class="point" style="background: rgba(255,227,167,0.7)"><div class="check gift"></div>Excellent Holiday Gift!</div>-->
+        
+        <p class="boxFont4"><strong class="price1c mainPrice">$95.76</strong> <em>one-time payment</em></p>
+        <div class="selector" style="display:none;">
+          <select id="boxOrDown">
+            <option value="download">Immediate Download</option>
+            <option value="box">Shipped Box</option>
+          </select>
+          <a id="openBox3" data-fancybox data-src="#hidden-content3" href="javascript:;">?</a></div>
+        <div class="addCartBtn addItemToCart">PURCHASE</div>
+        <input id="counter4" class="counter" type="number" min="1" max="30" step="1" value="1" style="display:none;">
+        </div>
+      <div id="3month" class="priceBox2">
+        <div class="topPrice">
+          <div class="topLabel">3-MONTH ACCESS</div>
+		  <div class="topAmount">$11.00</div>
+          <div class="topMonth">per month</div>	
+        </div>
+        <div class="point">
+          <div class="check yes"></div>
+          No Ads + Offline Use</div>
+        <div class="point">
+          <div class="check yes"></div>
+          <strong>30-day</strong> Satisfaction Guarantee</div>
+        <div class="point">
+          <div class="check yes"></div>
+          450+ Lessons & 1300+ exercises</div>
+        <div class="point">
+          <div class="check yes"></div>
+          PC, Mac, iOS, Android, Chrome OS</div>
+        <div class="point">
+          <div class="check yes"></div>
+          Multiple Devices & Cloud Sync</div>
+        <div class="point">
+          <div class="check no"></div>
+          Personal Language Mentoring</div>
+        <div class="point">
+          <div class="check no"></div>
+          Pay Once and Use Forever!</div>
+        <div class="point">
+          <div class="check no"></div>
+          Free Lifetime Upgrades</div>
+        <p class="boxFont4"> <strong class="price4c mainPrice">$95.76</strong> <em>one-time payment</em></p>
+        <input id="counter1" class="counter" type="number" min="1" max="30" step="1" value="1" style="display:none;">
+        <div class="addCartBtn addItemToCart">PURCHASE</div>
+      </div>
+      <div id="6month" class="priceBox2">
+        <div class="topPrice">
+          <div class="topLabel">6-MONTH ACCESS</div>
+		  <div class="topAmount"></div>
+          <div class="topMonth">per month</div>		
+        </div>
+        <div class="point">
+          <div class="check yes"></div>
+          No Ads + Offline Use</div>
+        <div class="point">
+          <div class="check yes"></div>
+          <strong>30-day</strong> Satisfaction Guarantee</div>
+        <div class="point">
+          <div class="check yes"></div>
+          450+ Lessons & 1300+ exercises</div>
+        <div class="point">
+          <div class="check yes"></div>
+          PC, Mac, iOS, Android, Chrome OS</div>
+        <div class="point">
+          <div class="check yes"></div>
+          Multiple Devices & Cloud Sync</div>
+        <div class="point">
+          <div class="check no"></div>
+          Personal Language Mentoring</div>
+        <div class="point">
+          <div class="check no"></div>
+          Pay Once and Use Forever!</div>
+        <div class="point">
+          <div class="check no"></div>
+          Free Lifetime Upgrades</div>
+        <p class="boxFont4"><strong class="price3c mainPrice">$95.76</strong> <em>one-time payment</em></p>
+        <input id="counter2" class="counter" type="number" min="1" max="30" step="1" value="1" style="display:none;">
+        <div class="addCartBtn addItemToCart">PURCHASE</div>
+      </div>
+      <div id="12month" class="priceBox2">
+        <div class="topPrice">
+          <div class="topLabel">12-MONTH ACCESS</div>
+		  <div class="topAmount"></div>
+          <div class="topMonth">per month</div>		
+        </div>
+        <div class="point">
+          <div class="check yes"></div>
+          No Ads + Offline Use</div>
+        <div class="point">
+          <div class="check yes"></div>
+          <strong>30-day</strong> Satisfaction Guarantee</div>
+        <div class="point">
+          <div class="check yes"></div>
+          450+ Lessons & 1300+ exercises</div>
+        <div class="point">
+          <div class="check yes"></div>
+          PC, Mac, iOS, Android, Chrome OS</div>
+        <div class="point">
+          <div class="check yes"></div>
+          Multiple Devices & Cloud Sync</div>
+        <div class="point">
+          <div class="check no"></div>
+          Personal Language Mentoring</div>
+        <div class="point">
+          <div class="check no"></div>
+          Pay Once and Use Forever!</div>
+        <div class="point">
+          <div class="check no"></div>
+          Free Lifetime Upgrades</div>
+        <p class="boxFont4"><strong class="price2c mainPrice">$95.76</strong> <em>one-time payment</em></p>
+        <input id="counter3" class="counter" type="number" min="1" max="30" step="1" value="1" style="display:none;">
+        <div class="addCartBtn addItemToCart">PURCHASE</div>
+      </div>
+  
+
+    </div>
+  </div>
+ </div>
+
+<textarea id="logger"></textarea>	
+	
+<div id="alert">
+  <div id="alert-content">
+    <p id="alert-message"></p>
+    <button id="alert-button">OKAY</button>
+  </div></div>
+
+<div class="loader"><div class="lds-ring"></div></div>
+</body>
+</html>
